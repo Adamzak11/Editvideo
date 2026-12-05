@@ -1,0 +1,500 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.4,
+  "text": " Sekarang ni, banyak sangat AI yang menarik.",
+  "words": [
+   [
+    0.0,
+    0.32,
+    " Sekarang"
+   ],
+   [
+    0.32,
+    0.5,
+    " ni,"
+   ],
+   [
+    0.56,
+    0.96,
+    " banyak"
+   ],
+   [
+    0.96,
+    1.48,
+    " sangat"
+   ],
+   [
+    1.48,
+    1.82,
+    " AI"
+   ],
+   [
+    1.82,
+    2.02,
+    " yang"
+   ],
+   [
+    2.02,
+    2.4,
+    " menarik."
+   ]
+  ]
+ },
+ {
+  "start": 2.6,
+  "end": 3.84,
+  "text": " Antaranya, Gemini.",
+  "words": [
+   [
+    2.6,
+    3.24,
+    " Antaranya,"
+   ],
+   [
+    3.34,
+    3.84,
+    " Gemini."
+   ]
+  ]
+ },
+ {
+  "start": 4.1,
+  "end": 7.62,
+  "text": " Kalau nak analisis gambar, video atau cari maklumat,",
+  "words": [
+   [
+    4.1,
+    4.64,
+    " Kalau"
+   ],
+   [
+    4.64,
+    4.84,
+    " nak"
+   ],
+   [
+    4.84,
+    5.26,
+    " analisis"
+   ],
+   [
+    5.26,
+    5.92,
+    " gambar,"
+   ],
+   [
+    5.94,
+    6.42,
+    " video"
+   ],
+   [
+    6.42,
+    6.74,
+    " atau"
+   ],
+   [
+    6.74,
+    7.14,
+    " cari"
+   ],
+   [
+    7.14,
+    7.62,
+    " maklumat,"
+   ]
+  ]
+ },
+ {
+  "start": 7.68,
+  "end": 9.78,
+  "text": " Gemini memang boleh membantu kita.",
+  "words": [
+   [
+    7.68,
+    8.26,
+    " Gemini"
+   ],
+   [
+    8.26,
+    8.66,
+    " memang"
+   ],
+   [
+    8.66,
+    9.14,
+    " boleh"
+   ],
+   [
+    9.14,
+    9.62,
+    " membantu"
+   ],
+   [
+    9.62,
+    9.78,
+    " kita."
+   ]
+  ]
+ },
+ {
+  "start": 10.16,
+  "end": 11.8,
+  "text": " Lepas tu, chat GPT.",
+  "words": [
+   [
+    10.16,
+    10.7,
+    " Lepas"
+   ],
+   [
+    10.7,
+    10.86,
+    " tu,"
+   ],
+   [
+    11.08,
+    11.32,
+    " chat"
+   ],
+   [
+    11.32,
+    11.8,
+    " GPT."
+   ]
+  ]
+ },
+ {
+  "start": 11.94,
+  "end": 13.72,
+  "text": " Yang ni memang serba boleh.",
+  "words": [
+   [
+    11.94,
+    12.38,
+    " Yang"
+   ],
+   [
+    12.38,
+    12.62,
+    " ni"
+   ],
+   [
+    12.62,
+    12.96,
+    " memang"
+   ],
+   [
+    12.96,
+    13.46,
+    " serba"
+   ],
+   [
+    13.46,
+    13.72,
+    " boleh."
+   ]
+  ]
+ },
+ {
+  "start": 13.92,
+  "end": 16.5,
+  "text": " Nak buat ayat iklan, cari idea konten,",
+  "words": [
+   [
+    13.92,
+    14.3,
+    " Nak"
+   ],
+   [
+    14.3,
+    14.5,
+    " buat"
+   ],
+   [
+    14.5,
+    14.78,
+    " ayat"
+   ],
+   [
+    14.78,
+    15.22,
+    " iklan,"
+   ],
+   [
+    15.38,
+    15.74,
+    " cari"
+   ],
+   [
+    15.74,
+    15.96,
+    " idea"
+   ],
+   [
+    15.96,
+    16.5,
+    " konten,"
+   ]
+  ]
+ },
+ {
+  "start": 16.64,
+  "end": 19.1,
+  "text": " buat gambar atau belajar sesuatu pun boleh.",
+  "words": [
+   [
+    16.64,
+    16.94,
+    " buat"
+   ],
+   [
+    16.94,
+    17.52,
+    " gambar"
+   ],
+   [
+    17.52,
+    17.74,
+    " atau"
+   ],
+   [
+    17.74,
+    18.14,
+    " belajar"
+   ],
+   [
+    18.14,
+    18.66,
+    " sesuatu"
+   ],
+   [
+    18.66,
+    18.84,
+    " pun"
+   ],
+   [
+    18.84,
+    19.1,
+    " boleh."
+   ]
+  ]
+ },
+ {
+  "start": 19.36,
+  "end": 20.52,
+  "text": " Kemudian ada Cloud.",
+  "words": [
+   [
+    19.36,
+    20.0,
+    " Kemudian"
+   ],
+   [
+    20.0,
+    20.22,
+    " ada"
+   ],
+   [
+    20.22,
+    20.52,
+    " Cloud."
+   ]
+  ]
+ },
+ {
+  "start": 20.7,
+  "end": 23.78,
+  "text": " Saya suka sebab ia bagus untuk kerja penulisan,",
+  "words": [
+   [
+    20.7,
+    21.18,
+    " Saya"
+   ],
+   [
+    21.18,
+    21.48,
+    " suka"
+   ],
+   [
+    21.48,
+    22.14,
+    " sebab"
+   ],
+   [
+    22.14,
+    22.26,
+    " ia"
+   ],
+   [
+    22.26,
+    22.66,
+    " bagus"
+   ],
+   [
+    22.66,
+    22.96,
+    " untuk"
+   ],
+   [
+    22.96,
+    23.28,
+    " kerja"
+   ],
+   [
+    23.28,
+    23.78,
+    " penulisan,"
+   ]
+  ]
+ },
+ {
+  "start": 24.02,
+  "end": 27.54,
+  "text": " baca dokumen dan bantu kita bina aplikasi atau coding.",
+  "words": [
+   [
+    24.02,
+    24.38,
+    " baca"
+   ],
+   [
+    24.38,
+    24.82,
+    " dokumen"
+   ],
+   [
+    24.82,
+    25.22,
+    " dan"
+   ],
+   [
+    25.22,
+    25.74,
+    " bantu"
+   ],
+   [
+    25.74,
+    25.9,
+    " kita"
+   ],
+   [
+    25.9,
+    26.32,
+    " bina"
+   ],
+   [
+    26.32,
+    26.94,
+    " aplikasi"
+   ],
+   [
+    26.94,
+    27.2,
+    " atau"
+   ],
+   [
+    27.2,
+    27.54,
+    " coding."
+   ]
+  ]
+ },
+ {
+  "start": 27.82,
+  "end": 29.44,
+  "text": " Kalau boleh pilih satu je,",
+  "words": [
+   [
+    27.82,
+    28.3,
+    " Kalau"
+   ],
+   [
+    28.3,
+    28.5,
+    " boleh"
+   ],
+   [
+    28.5,
+    28.82,
+    " pilih"
+   ],
+   [
+    28.82,
+    29.14,
+    " satu"
+   ],
+   [
+    29.14,
+    29.44,
+    " je,"
+   ]
+  ]
+ },
+ {
+  "start": 29.44,
+  "end": 32.54,
+  "text": " korang pilih Gemini, chat GPT atau Cloud?",
+  "words": [
+   [
+    29.44,
+    30.06,
+    " korang"
+   ],
+   [
+    30.06,
+    30.42,
+    " pilih"
+   ],
+   [
+    30.42,
+    30.82,
+    " Gemini,"
+   ],
+   [
+    30.98,
+    31.36,
+    " chat"
+   ],
+   [
+    31.36,
+    31.88,
+    " GPT"
+   ],
+   [
+    31.88,
+    32.24,
+    " atau"
+   ],
+   [
+    32.24,
+    32.54,
+    " Cloud?"
+   ]
+  ]
+ },
+ {
+  "start": 32.7,
+  "end": 33.84,
+  "text": " Comment dekat bawah.",
+  "words": [
+   [
+    32.7,
+    33.24,
+    " Comment"
+   ],
+   [
+    33.24,
+    33.52,
+    " dekat"
+   ],
+   [
+    33.52,
+    33.84,
+    " bawah."
+   ]
+  ]
+ }
+]
