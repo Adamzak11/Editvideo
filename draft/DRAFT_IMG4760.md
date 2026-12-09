@@ -46,7 +46,7 @@ Bahagian yang dibuang: senyap di awal (2.9 s), "emm" lepas "contohnya macam ni",
 | 10 | 15:1 – 17:4 | "Ada orang dia nak hasil bukan dari AI." | Knob balik ke EDITOR, label "nak hasil 100% manusia". | klik |
 | 11 | 17:4 – 19:5 | "Tapi kalau korang nak **jimat masa**," | Label "⏱ nak jimat masa". | tick stopwatch |
 | 12 | 19:5 – 20:7 | "cuba korang pakai **AI**." | Knob melompat ke AI dan jadi oren, label "→ pakai AI". | klik + ding |
-| 13 | 20:7 – 22:5 | "Nah, tengok macam mana hasil dia." | ⭐ **SEBELUM / SELEPAS:** garis wipe tunjuk green screen asal di kiri dan hasil siap di kanan, lepas tu sapu habis. | whoosh masuk/keluar |
+| 13 | 20:7 – 22:5 | "Nah, tengok macam mana hasil dia." | ⭐ **HASIL AKHIR (baru):** frame mengecil jadi kad 3D yang condong dan berpusing perlahan atas latar interior kabur bercahaya oren. Dua kad highlight (shot zoom muka dan shot "pakai AI") terbuka macam kipas di kiri dan kanan. Kilauan cahaya menyapu kad, label "● HASIL AKHIR" di atas. Masa "Padu", semua kad tutup dan frame hentak balik ke full screen dengan kilat. | whoosh, 2× pop kad, riser + ding, whoosh balik |
 | 14 | 22:6 – 23:4 | "**Padu** kan." | Cop "PADU." oren hentak masuk dan bergegar. | thud + scratch |
 | 15 | 23:4 – 25:1 | "Nah, adakah yang nak **belajar**, cuba **komen**." | Kotak komen putih naik, menaip "nak belajar!", butang hantar ditekan. **Tiada "link di bio".** | taip + pop + ding |
 
