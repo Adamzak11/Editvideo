@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .fx-flash {
+      position: absolute;
+      inset: 0;
+      background: #fffbe0;
+      opacity: 0;
+    }
+    #fx-bolt {
+      position: absolute;
+      left: 290px;
+      top: 0;
+      width: 500px;
+      height: 1920px;
+      opacity: 0;
+    }
+    #fx-wipe {
+      position: absolute;
+      left: -560px;
+      top: -840px;
+      width: 2200px;
+      height: 3600px;
+      background: var(--color-accent);
+      transform-origin: 50% 50%;
+    }
+    #fx-whip {
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(0deg, rgba(255, 225, 0, 0) 0px, rgba(255, 225, 0, 0) 40px, rgba(255, 225, 0, 0.55) 44px, rgba(255, 225, 0, 0) 52px);
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="fx" data-width="1080" data-height="1920" data-layout-ignore>
+    <svg id="fx-bolt" viewBox="0 0 100 380" preserveAspectRatio="none"><path d="M60 0 L22 170 L52 170 L18 380 L84 140 L54 140 L82 0 Z" fill="#FFE100" /></svg>
+    <div id="fx-f1" class="fx-flash"></div>
+    <div id="fx-wipe"></div>
+    <div id="fx-whip"></div>
+    <div id="fx-f2" class="fx-flash"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // 1. hook -> zero: lightning strike + white flash at 3.0
+    tl.fromTo("#fx-bolt", { opacity: 0, scaleY: 0, transformOrigin: "50% 0%" }, { opacity: 1, scaleY: 1, duration: 0.1, ease: "power4.in" }, 2.82);
+    tl.fromTo("#fx-bolt", { opacity: 1 }, { immediateRender: false, opacity: 0, duration: 0.12 }, 2.95);
+    tl.fromTo("#fx-f1", { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, 2.92);
+    tl.fromTo("#fx-f1", { opacity: 1 }, { immediateRender: false, opacity: 0, duration: 0.3, ease: "power2.out" }, 3.0);
+    // 2. zero -> person: diagonal yellow slash wipe across the cut at 6.0
+    tl.fromTo("#fx-wipe", { x: -2500, rotation: 28 }, { x: 0, rotation: 28, duration: 0.24, ease: "power3.in" }, 5.78);
+    tl.fromTo("#fx-wipe", { x: 0 }, { immediateRender: false, x: 2500, duration: 0.28, ease: "power3.out" }, 6.04);
+    // 3. person -> pillars: whip streaks at 10.0
+    tl.fromTo("#fx-whip", { opacity: 0, x: 0 }, { opacity: 1, x: -200, duration: 0.12, ease: "power2.in" }, 9.86);
+    tl.fromTo("#fx-whip", { opacity: 1, x: -200 }, { immediateRender: false, opacity: 0, x: -400, duration: 0.18, ease: "power2.out" }, 9.98);
+    // 4. words -> end card: flash on the bolt at 20.5
+    tl.fromTo("#fx-f2", { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, 21.64);
+    tl.fromTo("#fx-f2", { opacity: 1 }, { immediateRender: false, opacity: 0, duration: 0.35, ease: "power2.out" }, 21.7);
+    window.__timelines["fx"] = tl;
+  </script>
+</template>

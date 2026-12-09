@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: var(--font-display), sans-serif;
+    }
+    .w-word {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 768px;
+      height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -4px;
+      white-space: nowrap;
+      opacity: 0;
+    }
+    #w1 { font-size: 400px; color: var(--color-accent); }
+    #w2 { font-size: 200px; color: var(--color-ink); }
+    #w3 { font-size: 108px; color: var(--color-accent); }
+    #w4 { font-size: 124px; color: var(--color-ink); }
+    #w-dots {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1060px;
+      display: flex;
+      justify-content: center;
+      gap: 34px;
+    }
+    .w-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+    }
+  </style>
+  <div id="root" data-composition-id="words" data-width="1080" data-height="1920">
+    <div id="w1" class="w-word">AI</div>
+    <div id="w2" class="w-word">VIDEO</div>
+    <div id="w3" class="w-word">TECHNOLOGY</div>
+    <div id="w4" class="w-word">EDUCATION</div>
+    <div id="w-dots"><div id="w-d1" class="w-dot"></div><div id="w-d2" class="w-dot"></div><div id="w-d3" class="w-dot"></div><div id="w-d4" class="w-dot"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const step = 0.5;
+    ["#w1", "#w2", "#w3", "#w4"].forEach((s, i) => {
+      const t = i * step;
+      tl.fromTo(s, { opacity: 0, scale: 2.4, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out" }, t);
+      tl.fromTo(s, { scale: 1 }, { immediateRender: false, scale: 1.08, duration: step - 0.26, ease: "none" }, t + 0.16);
+      if (i < 3) tl.fromTo(s, { opacity: 1 }, { immediateRender: false, opacity: 0, scale: 0.7, duration: 0.1, ease: "power2.in" }, t + step - 0.1);
+      tl.fromTo("#w-d" + (i + 1), { backgroundColor: "rgba(255,255,255,0.25)", scale: 1 }, { backgroundColor: "#FFE100", scale: 1.3, duration: 0.12, ease: "back.out(3)" }, t);
+    });
+    tl.fromTo("#w4", { opacity: 1, scale: 1.08 }, { immediateRender: false, opacity: 0, scale: 1.6, filter: "blur(10px)", duration: 0.16, ease: "power2.in" }, 1.84);
+    tl.fromTo("#w-dots", { opacity: 1 }, { opacity: 0, duration: 0.12 }, 1.86);
+    window.__timelines["words"] = tl;
+  </script>
+</template>

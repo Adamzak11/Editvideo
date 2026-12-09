@@ -1,2 +1,5 @@
 *.wav
 *.mov
+__pycache__/
+.hyperframes/
+node_modules/

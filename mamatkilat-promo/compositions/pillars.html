@@ -1,0 +1,136 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: var(--font-display), sans-serif;
+    }
+    #pil-kicker {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 300px;
+      text-align: center;
+      color: var(--color-accent);
+      font-size: 44px;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 4px;
+    }
+    .pil-card {
+      position: absolute;
+      left: 210px;
+      top: 430px;
+      width: 660px;
+      height: 680px;
+      border-radius: 44px;
+      background: #0b0b0b;
+      border: 6px solid var(--color-accent);
+      box-shadow: 0 0 70px rgba(255, 225, 0, 0.55), inset 0 0 40px rgba(255, 225, 0, 0.12);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 34px;
+      opacity: 0;
+    }
+    .pil-num {
+      position: absolute;
+      left: 40px;
+      top: 30px;
+      color: var(--color-accent);
+      font-size: 48px;
+      font-weight: 900;
+      font-style: italic;
+    }
+    .pil-card svg {
+      width: 230px;
+      height: 230px;
+    }
+    .pil-label {
+      color: var(--color-ink);
+      font-size: 66px;
+      font-weight: 900;
+      font-style: italic;
+      line-height: 1.05;
+      text-align: center;
+    }
+    .pil-mini {
+      position: absolute;
+      width: 310px;
+      height: 280px;
+      border-radius: 30px;
+      background: #0b0b0b;
+      border: 4px solid var(--color-accent);
+      box-shadow: 0 0 36px rgba(255, 225, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: var(--color-ink);
+      font-size: 32px;
+      font-weight: 800;
+      font-style: italic;
+      text-align: center;
+      line-height: 1.1;
+      opacity: 0;
+    }
+    .pil-mini svg {
+      width: 100px;
+      height: 100px;
+    }
+    #pil-m1 { left: 130px; top: 400px; }
+    #pil-m2 { left: 460px; top: 400px; }
+    #pil-m3 { left: 130px; top: 700px; }
+    #pil-m4 { left: 460px; top: 700px; }
+    #pil-m5 { left: 295px; top: 1000px; }
+  </style>
+  <div id="root" data-composition-id="pillars" data-width="1080" data-height="1920">
+    <div id="pil-kicker">APA YANG KAU BELAJAR</div>
+
+    <div id="pil-c1" class="pil-card"><span class="pil-num">01</span>
+      <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><rect x="6" y="24" width="52" height="34" rx="4"/><path d="M6 24 L10 10 L58 14 L54 24" /><path d="M18 11 L14 23 M30 12 L26 23 M42 13 L38 24" /><path d="M27 33 L41 41 L27 49 Z" fill="#FFE100" stroke="#FFE100"/></svg>
+      <div class="pil-label">Tutorial<br />Video AI</div></div>
+    <div id="pil-c2" class="pil-card"><span class="pil-num">02</span>
+      <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><rect x="12" y="18" width="40" height="32" rx="10"/><circle cx="32" cy="8" r="3"/><path d="M32 11 V18"/><circle cx="24" cy="32" r="4" fill="#FFE100" stroke="#FFE100"/><circle cx="40" cy="32" r="4" fill="#FFE100" stroke="#FFE100"/><path d="M25 42 Q32 47 39 42"/><path d="M12 32 H6 M52 32 H58"/></svg>
+      <div class="pil-label">Prompt &amp;<br />AI Tools</div></div>
+    <div id="pil-c3" class="pil-card"><span class="pil-num">03</span>
+      <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><rect x="8" y="40" width="9" height="16" fill="#FFE100" stroke="#FFE100"/><rect x="22" y="32" width="9" height="24" fill="#FFE100" stroke="#FFE100"/><rect x="36" y="24" width="9" height="32" fill="#FFE100" stroke="#FFE100"/><path d="M8 30 L24 18 L34 24 L54 8"/><path d="M44 8 H54 V18"/></svg>
+      <div class="pil-label">Bisnes<br />Digital</div></div>
+    <div id="pil-c4" class="pil-card"><span class="pil-num">04</span>
+      <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 18 L8 32 L22 46"/><path d="M42 18 L56 32 L42 46"/><path d="M36 12 L28 52" stroke="#FFE100"/></svg>
+      <div class="pil-label">Bina Web &amp; Sistem<br />(No-Code)</div></div>
+    <div id="pil-c5" class="pil-card"><span class="pil-num">05</span>
+      <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M20 56 V46 Q10 40 10 28 Q10 8 32 8 Q52 8 52 26 L57 36 L51 38 V46 Q51 50 46 50 H40 V56"/><rect x="24" y="20" width="16" height="16" rx="2" fill="#FFE100" stroke="#FFE100"/><path d="M28 16 V20 M36 16 V20 M28 36 V40 M36 36 V40 M20 24 H24 M20 32 H24 M40 24 H44 M40 32 H44"/></svg>
+      <div class="pil-label">Automasi AI &amp;<br />Produktiviti</div></div>
+
+    <div id="pil-m1" class="pil-mini"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><rect x="6" y="24" width="52" height="34" rx="4"/><path d="M6 24 L10 10 L58 14 L54 24" /><path d="M27 33 L41 41 L27 49 Z" fill="#FFE100" stroke="#FFE100"/></svg>Tutorial<br />Video AI</div>
+    <div id="pil-m2" class="pil-mini"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><rect x="12" y="18" width="40" height="32" rx="10"/><circle cx="24" cy="32" r="4" fill="#FFE100" stroke="#FFE100"/><circle cx="40" cy="32" r="4" fill="#FFE100" stroke="#FFE100"/><path d="M32 11 V18"/></svg>Prompt &amp;<br />AI Tools</div>
+    <div id="pil-m3" class="pil-mini"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><rect x="8" y="40" width="9" height="16" fill="#FFE100" stroke="#FFE100"/><rect x="22" y="32" width="9" height="24" fill="#FFE100" stroke="#FFE100"/><rect x="36" y="24" width="9" height="32" fill="#FFE100" stroke="#FFE100"/><path d="M8 30 L24 18 L34 24 L54 8"/></svg>Bisnes<br />Digital</div>
+    <div id="pil-m4" class="pil-mini"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 18 L8 32 L22 46"/><path d="M42 18 L56 32 L42 46"/><path d="M36 12 L28 52" stroke="#FFE100"/></svg>Bina Web &amp;<br />Sistem</div>
+    <div id="pil-m5" class="pil-mini"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M20 56 V46 Q10 40 10 28 Q10 8 32 8 Q52 8 52 26 L57 36 L51 38 V46 Q51 50 46 50 H40 V56"/><rect x="24" y="20" width="16" height="16" rx="2" fill="#FFE100" stroke="#FFE100"/></svg>Automasi AI</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pil-kicker", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }, 0.1);
+    // one pillar at a time, whipping through frame
+    const step = 1.05;
+    ["#pil-c1", "#pil-c2", "#pil-c3", "#pil-c4", "#pil-c5"].forEach((s, i) => {
+      const t = 0.12 + i * step;
+      tl.fromTo(s, { opacity: 0, x: 1000, skewX: -14, rotation: 4, filter: "blur(18px)" }, { opacity: 1, x: 0, skewX: 0, rotation: 0, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, t);
+      tl.fromTo(s, { scale: 1 }, { immediateRender: false, scale: 1.05, duration: step - 0.36, ease: "sine.out" }, t + 0.2);
+      tl.fromTo(s, { x: 0, opacity: 1, filter: "blur(0px)" }, { immediateRender: false, x: -1000, opacity: 0, filter: "blur(18px)", skewX: 14, duration: 0.16, ease: "power3.in" }, t + step - 0.16);
+    });
+    // then all five settle into the banner's grid
+    const gridAt = 0.12 + 5 * step;
+    tl.fromTo("#pil-kicker", { opacity: 1 }, { immediateRender: false, opacity: 0, duration: 0.15 }, gridAt - 0.15);
+    ["#pil-m1", "#pil-m2", "#pil-m3", "#pil-m4", "#pil-m5"].forEach((s, i) => {
+      tl.fromTo(s, { opacity: 0, scale: 0.3, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.25, ease: "back.out(2.4)" }, gridAt + i * 0.08);
+    });
+    // zoom through the grid into the next scene
+    tl.fromTo(".pil-mini", { filter: "blur(0px)", scale: 1, opacity: 1 }, { immediateRender: false, scale: 2.4, opacity: 0, filter: "blur(16px)", duration: 0.22, ease: "power3.in" }, 6.45);
+    window.__timelines["pillars"] = tl;
+  </script>
+</template>

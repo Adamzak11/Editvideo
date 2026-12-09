@@ -1,0 +1,115 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: var(--font-display), sans-serif;
+    }
+    #end-bolt {
+      position: absolute;
+      left: 390px;
+      top: 330px;
+      width: 300px;
+    }
+    #end-word {
+      position: absolute;
+      left: 140px;
+      top: 620px;
+      width: 800px;
+    }
+    #end-sub {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 808px;
+      text-align: center;
+      color: var(--color-ink);
+      font-size: 34px;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 5px;
+    }
+    #end-search {
+      position: absolute;
+      left: 150px;
+      top: 930px;
+      width: 640px;
+      height: 120px;
+      border-radius: 60px;
+      background: var(--color-accent);
+      box-shadow: 0 0 60px rgba(255, 225, 0, 0.55);
+      display: flex;
+      align-items: center;
+      padding-left: 22px;
+      gap: 22px;
+    }
+    #end-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #050505;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: none;
+    }
+    #end-url {
+      color: #050505;
+      font-size: 60px;
+      font-weight: 900;
+      font-style: italic;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    #end-cursor {
+      position: absolute;
+      left: 700px;
+      top: 1010px;
+      width: 90px;
+    }
+    #end-foot {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      color: var(--color-ink);
+      font-size: 34px;
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.45;
+    }
+    #end-foot b {
+      color: var(--color-accent);
+    }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
+    <img id="end-bolt" src="assets/bolt.png" alt="" />
+    <img id="end-word" src="assets/wordmark.png" alt="MAMATKILAT" />
+    <div id="end-sub">AI CREATOR &amp; EDUCATOR</div>
+    <div id="end-search">
+      <div id="end-icon"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="6.5"/><path d="M15 15 L21 21"/></svg></div>
+      <div id="end-url">MamatKilat.my</div>
+    </div>
+    <svg id="end-cursor" viewBox="0 0 40 52"><path d="M3 3 L3 42 L13 33 L20 49 L27 46 L20 30 L34 30 Z" fill="#fff" stroke="#050505" stroke-width="3" stroke-linejoin="round"/></svg>
+    <div id="end-foot">Tutorial <b>•</b> Tools <b>•</b> Resources<br />Produk <b>•</b> Komuniti</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // bolt strikes in under the flash, then the wordmark wipes in beside it
+    tl.fromTo("#end-bolt", { opacity: 0, scale: 3, rotation: -20, y: -200 }, { opacity: 1, scale: 1, rotation: 0, y: 0, duration: 0.3, ease: "power4.out" }, 0.02);
+    tl.fromTo("#end-bolt", { x: 0 }, { immediateRender: false, keyframes: { x: [0, -10, 8, -5, 0] }, duration: 0.2, ease: "none" }, 0.32);
+    tl.fromTo("#end-word", { clipPath: "inset(0 100% 0 0)", x: -40 }, { clipPath: "inset(0 0% 0 0)", x: 0, duration: 0.4, ease: "power3.out" }, 0.45);
+    tl.fromTo("#end-sub", { opacity: 0, scaleX: 1.3 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "power3.out" }, 0.75);
+    // search bar opens, URL types, cursor clicks it
+    tl.fromTo("#end-search", { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.3, ease: "back.out(1.8)" }, 1.0);
+    tl.fromTo("#end-url", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.65, ease: "steps(13)" }, 1.25);
+    tl.fromTo("#end-cursor", { opacity: 0, x: 300, y: 300 }, { opacity: 1, x: 0, y: 0, duration: 0.4, ease: "power3.out" }, 1.9);
+    tl.fromTo("#end-cursor", { scale: 1 }, { immediateRender: false, keyframes: { scale: [1, 0.8, 1] }, duration: 0.18, ease: "none" }, 2.32);
+    tl.fromTo("#end-search", { scale: 1 }, { immediateRender: false, keyframes: { scale: [1, 1.08, 1] }, duration: 0.3, ease: "power2.out" }, 2.36);
+    tl.fromTo("#end-foot", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 2.5);
+    tl.fromTo("#end-cursor", { opacity: 1 }, { immediateRender: false, opacity: 0, duration: 0.3 }, 3.2);
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>

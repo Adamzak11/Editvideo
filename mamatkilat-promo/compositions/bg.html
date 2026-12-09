@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: var(--color-ground);
+    }
+    #bg-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 42%, rgba(255, 225, 0, 0.22) 0%, rgba(255, 225, 0, 0.06) 35%, rgba(0, 0, 0, 0) 62%);
+    }
+    .bg-slash {
+      position: absolute;
+      width: 260px;
+      height: 3000px;
+      top: -540px;
+      background: var(--color-accent);
+    }
+    #bg-dots {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 225, 0, 0.55) 1.6px, transparent 2px);
+      background-size: 22px 22px;
+      -webkit-mask-image: radial-gradient(circle at 85% 12%, #000 0%, transparent 35%);
+      mask-image: radial-gradient(circle at 85% 12%, #000 0%, transparent 35%);
+      opacity: 0.5;
+    }
+  </style>
+  <div id="root" data-composition-id="bg" data-width="1080" data-height="1920" data-layout-ignore>
+    <div id="bg-glow"></div>
+    <div id="bg-s1" class="bg-slash"></div>
+    <div id="bg-s2" class="bg-slash"></div>
+    <div id="bg-s3" class="bg-slash"></div>
+    <div id="bg-s4" class="bg-slash"></div>
+    <div id="bg-dots"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // diagonal lightning slashes from the banner, drifting slowly
+    tl.fromTo("#bg-s1", { x: -420, rotation: 32, opacity: 0.22, scaleX: 0.5 }, { x: -300, rotation: 32, opacity: 0.22, scaleX: 0.5, duration: 24.5, ease: "none" }, 0);
+    tl.fromTo("#bg-s2", { x: 980, rotation: 32, opacity: 0.16, scaleX: 0.25 }, { x: 860, rotation: 32, opacity: 0.16, scaleX: 0.25, duration: 24.5, ease: "none" }, 0);
+    tl.fromTo("#bg-s3", { x: 1160, rotation: 32, opacity: 0.3, scaleX: 0.08 }, { x: 1020, rotation: 32, opacity: 0.3, scaleX: 0.08, duration: 24.5, ease: "none" }, 0);
+    tl.fromTo("#bg-s4", { x: -160, rotation: 32, opacity: 0.2, scaleX: 0.05 }, { x: -20, rotation: 32, opacity: 0.2, scaleX: 0.05, duration: 24.5, ease: "none" }, 0);
+    tl.fromTo("#bg-glow", { scale: 1 }, { scale: 1.12, duration: 24.5, ease: "sine.inOut" }, 0);
+    window.__timelines["bg"] = tl;
+  </script>
+</template>
