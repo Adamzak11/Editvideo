@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #soalan-scrim { position: absolute; left: 0; top: 560px; width: 1080px; height: 860px;
+      background: radial-gradient(ellipse 62% 50% at 22% 55%, rgba(10,8,6,.7) 0%, rgba(10,8,6,.34) 55%, rgba(10,8,6,0) 100%); }
+    #soalan-q { position: absolute; left: 120px; top: 640px; width: 600px; font-family: "Caladea"; font-style: italic;
+      font-weight: 700; font-size: 84px; line-height: 1.02; color: var(--cream); text-shadow: 0 6px 30px rgba(0,0,0,.5); }
+    #soalan-q span { display: inline-block; }
+    #soalan-w7 { color: var(--gold); font-size: 116px; }
+    #soalan-ring { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    #soalan-cta { position: absolute; left: 120px; top: 1080px; width: 760px; }
+    #soalan-brand { font-family: "Inter"; font-weight: 700; font-size: 28px; letter-spacing: .22em; color: var(--gold); }
+    #soalan-row { margin-top: 22px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+    #soalan-pill { height: 92px; padding: 0 42px; border-radius: 46px; background: var(--chili); color: var(--cream);
+      font-family: "Inter"; font-weight: 700; font-size: 36px; display: flex; align-items: center; white-space: nowrap; }
+    #soalan-bio { font-family: "Inter"; font-weight: 700; font-size: 32px; color: var(--cream); opacity: .85; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="soalan" data-width="1080" data-height="1920">
+    <div id="soalan-scrim" data-layout-ignore></div>
+    <svg id="soalan-ring" viewBox="0 0 1080 1920" data-layout-ignore>
+      <path id="soalan-circle" fill="none" stroke="#F3E9D6" stroke-width="6" stroke-linecap="round"
+        d="M210 1640 C 240 1520, 860 1500, 930 1610 C 990 1710, 700 1830, 470 1815 C 250 1800, 150 1720, 230 1630 C 260 1600, 320 1585, 360 1580" />
+    </svg>
+    <div id="soalan-q" data-layout-allow-overlap>
+      <span id="soalan-w1">Korang</span> <span id="soalan-w2">paling</span> <span id="soalan-w3">suka</span>
+      <span id="soalan-w4">makan</span> <span id="soalan-w5">sambal</span> <span id="soalan-w6">dengan</span>
+      <span id="soalan-w7">apa?</span>
+    </div>
+    <div id="soalan-cta">
+      <div id="soalan-brand">REMY'S · IBU SAMBAL</div>
+      <div id="soalan-row">
+        <div id="soalan-pill" data-var-text="cta">Dapatkan di link bio →</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#soalan-scrim", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
+    // Setiap perkataan muncul ikut masa sebutan
+    [0.0, 0.46, 0.68, 0.9, 1.16, 1.52, 1.7].forEach((t, i) => {
+      tl.fromTo("#soalan-w" + (i + 1), { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, t);
+    });
+    tl.fromTo("#soalan-w7", { rotation: -4 }, { rotation: 0, duration: 0.4, ease: "back.out(2.2)" }, 1.7);
+    // Bulatan "lukisan tangan" pada kuali
+    const c = document.querySelector("#soalan-circle");
+    const L = c.getTotalLength();
+    tl.fromTo(c, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, 0.5);
+    // CTA naik
+    tl.fromTo("#soalan-cta", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#soalan-pill", { scale: 0.9 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 0.35);
+    window.__timelines["soalan"] = tl;
+  </script>
+</template>

@@ -1,0 +1,148 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.62,
+  "text": " korang tahu tak, satu sambal ni boleh naikkan selera macam-macam menu",
+  "words": [
+   [
+    0.0,
+    0.7,
+    " korang"
+   ],
+   [
+    0.7,
+    0.9,
+    " tahu"
+   ],
+   [
+    0.9,
+    1.3,
+    " tak,"
+   ],
+   [
+    1.42,
+    1.7,
+    " satu"
+   ],
+   [
+    1.7,
+    2.14,
+    " sambal"
+   ],
+   [
+    2.14,
+    2.32,
+    " ni"
+   ],
+   [
+    2.32,
+    2.52,
+    " boleh"
+   ],
+   [
+    2.52,
+    3.08,
+    " naikkan"
+   ],
+   [
+    3.08,
+    3.44,
+    " selera"
+   ],
+   [
+    3.44,
+    3.78,
+    " macam"
+   ],
+   [
+    3.78,
+    4.02,
+    "-macam"
+   ],
+   [
+    4.02,
+    4.62,
+    " menu"
+   ]
+  ]
+ },
+ {
+  "start": 4.62,
+  "end": 7.84,
+  "text": " nasi goreng, mie goreng, nasi lemak",
+  "words": [
+   [
+    4.62,
+    5.1,
+    " nasi"
+   ],
+   [
+    5.1,
+    5.68,
+    " goreng,"
+   ],
+   [
+    5.96,
+    5.96,
+    " mie"
+   ],
+   [
+    5.96,
+    6.66,
+    " goreng,"
+   ],
+   [
+    6.78,
+    7.0,
+    " nasi"
+   ],
+   [
+    7.0,
+    7.84,
+    " lemak"
+   ]
+  ]
+ },
+ {
+  "start": 7.84,
+  "end": 9.74,
+  "text": " korang paling suka makan sambal dengan apa?",
+  "words": [
+   [
+    7.84,
+    8.3,
+    " korang"
+   ],
+   [
+    8.3,
+    8.52,
+    " paling"
+   ],
+   [
+    8.52,
+    8.74,
+    " suka"
+   ],
+   [
+    8.74,
+    9.0,
+    " makan"
+   ],
+   [
+    9.0,
+    9.36,
+    " sambal"
+   ],
+   [
+    9.36,
+    9.54,
+    " dengan"
+   ],
+   [
+    9.54,
+    9.74,
+    " apa?"
+   ]
+  ]
+ }
+]

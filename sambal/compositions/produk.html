@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #produk-frame { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    #produk-card { position: absolute; left: 120px; top: 820px; width: 380px; height: 150px;
+      background: rgba(14,12,10,.86); border: 2px solid rgba(226,178,84,.55); border-radius: 6px; padding: 22px 26px; }
+    #produk-tag { font-family: "JetBrains Mono"; font-size: 24px; letter-spacing: .12em; color: var(--gold); }
+    #produk-name { margin-top: 8px; font-family: "Caladea"; font-style: italic; font-weight: 700; font-size: 64px;
+      line-height: 1; color: var(--cream); }
+  </style>
+  <div id="root" data-composition-id="produk" data-width="1080" data-height="1920">
+    <svg id="produk-frame" viewBox="0 0 1080 1920" data-layout-ignore>
+      <g id="produk-corners" fill="none" stroke="#E2B254" stroke-width="5" stroke-linecap="square">
+        <path d="M640 598 V560 H678" /><path d="M1012 560 H1050 V598" />
+        <path d="M640 1192 V1230 H678" /><path d="M1012 1230 H1050 V1192" />
+      </g>
+      <polyline id="produk-leader" points="500,896 560,956 640,956" fill="none" stroke="#E2B254" stroke-width="3" />
+      <circle id="produk-dot" cx="640" cy="956" r="8" fill="#E2B254" />
+    </svg>
+    <div id="produk-card">
+      <div id="produk-tag" data-var-text="tag">SATU SAMBAL</div>
+      <div id="produk-name" data-var-text="nama">Serbaguna</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const leader = document.querySelector("#produk-leader");
+    const len = 60 * Math.SQRT2 + 80;
+    // Bucu emas "mengunci" pada pek
+    tl.fromTo("#produk-corners", { opacity: 0, scale: 1.14, transformOrigin: "845px 895px" },
+      { opacity: 1, scale: 1, duration: 0.42, ease: "power3.out" }, 0.0);
+    tl.fromTo("#produk-dot", { scale: 0, transformOrigin: "640px 956px" }, { scale: 1, duration: 0.2, ease: "back.out(3)" }, 0.28);
+    tl.fromTo(leader, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: 0.3, ease: "power2.inOut" }, 0.34);
+    tl.fromTo("#produk-card", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.45, ease: "power3.out" }, 0.58);
+    tl.fromTo("#produk-name", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.72);
+    // Keluar
+    tl.to("#produk-card", { clipPath: "inset(0 0 0 100%)", duration: 0.3, ease: "power3.in" }, 2.78);
+    tl.to("#produk-frame", { opacity: 0, duration: 0.25, ease: "power2.in" }, 2.84);
+    window.__timelines["produk"] = tl;
+  </script>
+</template>

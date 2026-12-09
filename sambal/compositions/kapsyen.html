@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .kap-g { position: absolute; left: 120px; top: 1130px; width: 720px; text-align: center; opacity: 0; }
+    .kap-g span { display: inline-block; font-family: "Inter"; font-weight: 700; font-size: 56px; line-height: 1;
+      color: var(--cream); opacity: .38; margin: 0 6px; text-shadow: 0 3px 14px rgba(0,0,0,.65); }
+  </style>
+  <div id="root" data-composition-id="kapsyen" data-width="1080" data-height="1920">
+        <div class="kap-g" id="kap-g1"><span>satu</span><span>sambal</span><span>ni</span></div>
+    <div class="kap-g" id="kap-g2"><span>boleh</span><span>naikkan</span><span>selera</span></div>
+    <div class="kap-g" id="kap-g3"><span>macam-macam</span><span>menu</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // [mula kumpulan, tamat kumpulan, masa setiap perkataan, indeks kata kunci]
+    const G = [
+      [1.42, 2.3, [1.42, 1.7, 2.14], 1],
+      [2.32, 3.42, [2.32, 2.52, 3.08], 2],
+      [3.44, 4.58, [3.44, 4.02], 1],
+    ];
+    G.forEach(([s, e, words, key], gi) => {
+      const g = "#kap-g" + (gi + 1);
+      const spans = document.querySelectorAll(g + " span");
+      tl.fromTo(g, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, s);
+      words.forEach((t, wi) => {
+        tl.fromTo(spans[wi], { opacity: 0.38 }, { opacity: 1, duration: 0.08, ease: "none" }, t);
+        if (wi === key) {
+          tl.fromTo(spans[wi], { color: "#F3E9D6", scale: 1 }, { color: "#E2B254", scale: 1.0, duration: 0.12, ease: "power2.out" }, t);
+        }
+      });
+      tl.to(g, { opacity: 0, duration: 0.1, ease: "power2.in" }, e - 0.1);
+      tl.set(g, { opacity: 0, visibility: "hidden" }, e);
+    });
+    window.__timelines["kapsyen"] = tl;
+  </script>
+</template>

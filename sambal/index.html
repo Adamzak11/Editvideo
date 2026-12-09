@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ms" data-composition-variables="[
+    {&quot;id&quot;:&quot;gold&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Emas&quot;,&quot;default&quot;:&quot;#E2B254&quot;},
+    {&quot;id&quot;:&quot;chili&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Merah cili&quot;,&quot;default&quot;:&quot;#C8261E&quot;},
+    {&quot;id&quot;:&quot;cream&quot;,&quot;type&quot;:&quot;color&quot;,&quot;label&quot;:&quot;Krim&quot;,&quot;default&quot;:&quot;#F3E9D6&quot;}
+  ]">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, height=1920">
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Caladea";
+        font-style: italic;
+        font-weight: 700;
+        src: url("assets/fonts/Caladea-BoldItalic.ttf") format("truetype");
+      }
+      :root {
+        --gold: #e2b254;
+        --chili: #c8261e;
+        --cream: #f3e9d6;
+        --ink: #110f0d;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ink);
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      #cam {
+        position: absolute;
+        inset: 0;
+        will-change: transform;
+      }
+      #footage {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-txxr" id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+      <!-- Kamera: punch-in & tolak ke kuali dianimasi pada wrapper ini -->
+      <div data-hf-id="hf-ftaq" id="cam">
+        <video data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0,&quot;contrast&quot;:0.08,&quot;highlights&quot;:-0.08,&quot;shadows&quot;:0,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:0.06,&quot;tint&quot;:0,&quot;vibrance&quot;:0.08,&quot;saturation&quot;:0},&quot;details&quot;:{&quot;vignette&quot;:0.28,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0.12,&quot;grainSize&quot;:0.3,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-6b3j" id="footage" class="clip" src="assets/video/chef.mp4" data-start="0" data-duration="10" data-track-index="0" data-has-audio="true" data-volume="1" playsinline></video>
+      </div>
+
+      <!-- Babak (satu lorong, berturutan) -->
+      <div data-hf-id="hf-pcpw" id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="1.42" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div data-hf-id="hf-b4uz" id="produk" data-composition-id="produk" data-composition-src="compositions/produk.html" data-start="1.42" data-duration="3.2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div data-hf-id="hf-v5h8" id="menu" data-composition-id="menu" data-composition-src="compositions/menu.html" data-start="4.62" data-duration="3.22" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div data-hf-id="hf-8zt4" id="soalan" data-composition-id="soalan" data-composition-src="compositions/soalan.html" data-start="7.84" data-duration="2.16" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+
+      <!-- Kapsyen kata-demi-kata -->
+      <div data-hf-id="hf-2hu7" id="kapsyen" data-composition-id="kapsyen" data-composition-src="compositions/kapsyen.html" data-start="0" data-duration="4.62" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 3"></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // Hook: mula ketat pada pek, perlahan-lahan lepas
+      tl.fromTo("#cam", { scale: 1.12, transformOrigin: "72% 45%" }, { scale: 1.05, duration: 1.42, ease: "power2.out" }, 0);
+      // "satu sambal ni" — potong ke lebar penuh
+      tl.set("#cam", { scale: 1.0, transformOrigin: "50% 50%" }, 1.42);
+      tl.to("#cam", { scale: 1.03, duration: 3.2, ease: "none" }, 1.42);
+      // "nasi goreng" — punch-in pada muka + pek
+      tl.set("#cam", { scale: 1.09, transformOrigin: "55% 35%" }, 4.62);
+      tl.to("#cam", { scale: 1.11, duration: 3.2, ease: "none" }, 4.62);
+      // Soalan — tolak ke kuali
+      tl.set("#cam", { scale: 1.0, transformOrigin: "50% 100%" }, 7.84);
+      tl.to("#cam", { scale: 1.2, duration: 1.3, ease: "power2.inOut" }, 7.84);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #hook-scrim { position: absolute; left: 0; top: 760px; width: 1080px; height: 640px;
+      background: radial-gradient(ellipse 62% 50% at 22% 55%, rgba(10,8,6,.62) 0%, rgba(10,8,6,.34) 55%, rgba(10,8,6,0) 100%); }
+    #hook-kicker { position: absolute; left: 124px; top: 920px; font-family: "Inter"; font-weight: 700;
+      font-size: 28px; letter-spacing: .22em; color: var(--gold); white-space: nowrap; }
+    .hook-line { position: absolute; left: 124px; overflow: hidden; padding: 0 30px 12px 0; }
+    .hook-line span { display: block; font-family: "Caladea"; font-style: italic; font-weight: 700;
+      color: var(--cream); line-height: 1; white-space: nowrap; text-shadow: 0 6px 30px rgba(0,0,0,.45); }
+    #hook-l1 { top: 958px; } #hook-l1 span { font-size: 120px; }
+    #hook-l2 { top: 1052px; } #hook-l2 span { font-size: 168px; }
+    #hook-rule { position: absolute; left: 122px; top: 1228px; width: 440px; height: 9px;
+      background: var(--chili); transform-origin: 0 50%; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-scrim" data-layout-ignore></div>
+    <div id="hook-kicker" data-var-text="kicker">RESEPI CHEF · SAMBAL 101</div>
+    <div class="hook-line" id="hook-l1" data-layout-allow-overflow><span id="hook-t1">Ibu</span></div>
+    <div class="hook-line" id="hook-l2" data-layout-allow-overflow><span id="hook-t2">Sambal.</span></div>
+    <div id="hook-rule" data-layout-ignore></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0 sudah ada tajuk (thumbnail); baris kedua naik dari bawah
+    tl.fromTo("#hook-t2", { yPercent: 105 }, { yPercent: 0, duration: 0.42, ease: "power4.out" }, 0.04);
+    tl.fromTo("#hook-kicker", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#hook-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.inOut" }, 0.22);
+    // Keluar: mask ke atas
+    tl.to(["#hook-t1", "#hook-t2"], { yPercent: -110, duration: 0.28, ease: "power3.in", stagger: 0.04 }, 1.08);
+    tl.to(["#hook-kicker", "#hook-rule", "#hook-scrim"], { opacity: 0, duration: 0.22, ease: "power2.in" }, 1.14);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>
