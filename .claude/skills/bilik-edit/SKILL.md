@@ -52,3 +52,13 @@ Jangan letak overlay atas muka. Talking-head selfie biasanya isi frame dari y≈
    - Dalam HTML: `bgm.wav` volume .55, `sfx.wav` volume .8.
 7. **Render:** `npx hyperframes render -q delivery -f 30 -o <out>.mp4` (~2 min untuk 15 s). Semak `ebur128`: sasaran sekitar -14 LUFS, puncak ≤ -1 dB. Buat contact sheet untuk semak.
 8. **Simpan:** commit MP4 dan source (`index.html`, `audio.py`, transkrip) ke branch kerja. Fail `.wav`/`.mov` sudah di-gitignore.
+
+## Variasi "Bilik Edit+" (video green screen), contoh `img4760/`
+
+- **Buang latar:** potong segmen dulu (ffmpeg concat ke `cut.mp4`), kemudian `npx hyperframes remove-background cut.mp4 -o cut_alpha.mov`. Kelajuan lebih kurang 1.7 fps di CPU, dan fail ProRes sangat besar (~1.4 GB untuk 25 s). Lepas tu tukar ke webm: `ffmpeg -i cut_alpha.mov -vf "despill=type=green:mix=0.6:expand=0.1,format=yuva420p" -c:v libvpx-vp9 -pix_fmt yuva420p -crf 22 -b:v 0 person.webm`. Model AI ni buang dinding dan kerusi juga, bukan hijau saja.
+- **Latar baru:** jana guna ElevenLabs `creative_generate_image` (`bytedance-seedream-5-pro`). Ini guna kredit user, dan output keluar 16:9 2048×1152. Crop 768×1152, scale ke 1280×1920, kemudian `gblur=sigma=3` untuk depth. Host `elevenlabsusercontent.com` mesti dibenarkan dalam environment.
+- **Framing paras dada** (pilihan user): bungkus bg + orang dalam `#base` dengan `transform: translate(0,-430px) scale(1.55)` dan origin `44% 0`. Overlay mesti duduk di bawah dagu (y ≥ 1200).
+- **Arahan dalam video** (contoh "Claude, zoom pada muka saya"): taip ayat dia dalam prompt bar UI editor perkataan demi perkataan, kemudian buat zoom sebenar + bracket fokus.
+- **Blok tambahan:** toggle EDITOR↔AI (knob guna `x`, bukan `left`), kad 3D "HASIL AKHIR" dengan 2 kad highlight dari snapshot, cop "PADU.", kotak komen menaip (penutup engagement, tiada link bio).
+- **Jangan** tunjuk green screen asal (user tolak wipe sebelum/selepas).
+- **Render:** ~15 min untuk 25 s dengan video alpha + 3D. Jalankan di background.
