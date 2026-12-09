@@ -1,0 +1,2 @@
+faster-whisper
+av<16  # faster-whisper 1.2.x breaks on PyAV 16+
