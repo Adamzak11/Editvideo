@@ -74,8 +74,9 @@ h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:80
 .ver.v2{background:var(--g);color:#06210f}
 .shot{height:190px;background:#000;position:relative}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
-.shot.fit img{object-fit:contain;padding:10px}
+.shot.fit img{object-fit:contain;object-position:center;padding:12px}
 .shot.btm img{object-position:bottom}
+.shot.mid img{object-position:50% 45%}
 .prog{height:3px;background:var(--line)}
 .prog b{display:block;height:100%;width:0;background:var(--y)}
 .card.on .prog b{animation:fill var(--t,4s) linear forwards}
@@ -174,7 +175,7 @@ h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:80
       <li>Apa yang anda dapat<small>E-Book V2 + Video Panduan</small></li>
       <li>Benefit<small>4 perkara</small></li>
       <li>Bonus percuma<small>4 bonus + hasil Omni</small></li>
-      <li>Harga &amp; butang beli<small>RM 29.90</small></li>
+      <li>Harga + borang bayaran BCL<small>RM 29.90 · borang di-embed di sini</small></li>
       <li>Step selepas payment<small>email BCL</small></li>
     </ol>
     <ul class="anim">
@@ -191,16 +192,16 @@ h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:80
 const fb=[
  ['V2','t6','Alhamdulillah..dh JD.. Terima kasih tuan. Ikut satu2 step yg tuan bg','Beli baru satu jam, dah boleh buat video AI',''],
  ['V2','v2b','Okay.. mudah ikut sbb ajar step by step.. boleh ulang2 belajar sampai jadi.. & satu lg .. soalan dijawab tk kira masa. Klau org yg dh berumur mcm sy boleh ikut… apalagi anak2 muda','Feedback pakej panduan belajar','btm'],
- ['V2','v2a','Salam.. t kasih ajarkan cara hasilkan bahan ai','Bersama video hasil sendiri',''],
+ ['V2','v2a2','Salam.. t kasih ajarkan cara hasilkan bahan ai','Bersama video hasil sendiri','mid'],
  ['V2','v2vid1','Hasil video pembeli: Bab Kedua, Perjalanan Kerjaya 1986–2026','Hasil video V2','nq'],
  ['V2','v2vid2','Assalamualaikum.. percubaan ke 2.. tk smooth sgt.. ada part yg kena baiki','Hasil video percubaan ke-2',''],
  ['V1','t1','amat berbantu dari saya tak tau pape, sampaikan saya da bole buat 7 content dalam masa sehari untuk assignment','Pembeli V1','fit'],
  ['V1','t2','Korang beli lah, saya dah beli dengan abang nie. Senang nak faham','Komen TikTok','fit'],
- ['V1','t5','Dari tak pernah buat video AI, dah boleh buat!','My 1st project',''],
+ ['V1','t5','Dari tak pernah buat video AI, dah boleh buat!','My 1st project','mid'],
  ['V1','t3','Suka rse,jd jugak buat vdeo nmpk real..hihihi.','Pembeli V1','fit'],
- ['V1','t9','Alhamdulillah berjaya... First time buat','Group support',''],
- ['V1','t7','1st video edit (guna product sndiri) saje je test','First time buat',''],
- ['V1','t10','Saya try guna link Omni prompt generator yang admin bagi tu, ok tak','Hasil pakai Omni Prompt Generator',''],
+ ['V1','t9','Alhamdulillah berjaya... First time buat','Group support','mid'],
+ ['V1','t7','1st video edit (guna product sndiri) saje je test','First time buat','mid'],
+ ['V1','t10','Saya try guna link Omni prompt generator yang admin bagi tu, ok tak','Hasil pakai Omni Prompt Generator','mid'],
  ['V1','t4','lagi murah dari other seller','Komen live TikTok','fit']];
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const rail=document.getElementById('rail'),dots=document.getElementById('dots');
