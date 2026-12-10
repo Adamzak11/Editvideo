@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Pilihan design salespage</title>
+<meta name="claude:search" content="Perbandingan tiga pilihan design salespage untuk Kit Video AI (Beginner): gaya putih minimal premium, gaya timeline editor video gelap, dan gaya buku latihan sekolah. Setiap pilihan dipaparkan dalam bingkai telefon yang boleh diskrol, dengan kandungan yang sama: hero, silibus, benefit, bonus, testimoni dan harga RM 29.90. Juga dikenali sebagai moodboard, mockup landing page atau design options.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Inter:wght@400;600&family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&family=JetBrains+Mono:wght@500&family=Caveat:wght@700&family=Nunito:wght@400;700;800&family=Anton&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a designer's presentation board showing a client three directions
+   IDEA a studio pin-up wall: three phones side by side, each a live, scrollable salespage
+   PICTURE the three phone mockups themselves, filled with the real kit content and images
+   COLOUR board in the client's navy #0f006e with yellow #ffd60a labels; each phone has its own palette
+   TYPE Anton for board labels; each option brings its own pair
+   LAYOUT laptop: three phones in a row under a short title; 720px: two then one; phone: stacked */
+:root{color-scheme:dark;--bg:#0f006e;--ink:#fff;--soft:#d9d6ff;--y:#ffd60a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}
+.top{max-width:1240px;margin:0 auto 28px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}
+.top h1{font:400 clamp(36px,5vw,52px)/1.05 Anton,Impact,sans-serif;color:var(--y);margin:0;text-shadow:3px 3px 0 #000}
+.top p{margin:6px 0 0;color:var(--soft);max-width:44em}
+.board{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.opt h2{font:400 26px/1.1 Anton,Impact,sans-serif;margin:0;display:flex;gap:10px;align-items:center}
+.opt h2 b{background:var(--y);color:#111;border-radius:8px;padding:2px 10px;font-weight:400}
+.opt>p{color:var(--soft);margin:8px 0 6px;font-size:15px;min-height:3.2em}
+.fit{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0}
+.fit li{list-style:none;font-size:13px;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 10px}
+.phone{width:100%;max-width:380px;margin:0 auto;border:10px solid #000;border-radius:42px;background:#000;box-shadow:0 0 0 2px #333,0 24px 40px rgba(0,0,0,.45);overflow:hidden}
+.screen{height:720px;overflow-y:auto;overscroll-behavior:contain;border-radius:32px;scrollbar-width:thin}
+.hint{text-align:center;font-size:13px;color:var(--soft);margin-top:10px}
+.now{max-width:1240px;margin:36px auto 0;border-top:1px solid rgba(255,255,255,.2);padding-top:20px;color:var(--soft);font-size:15px}
+.now a{color:var(--y)}
+@media(max-width:1150px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.board{grid-template-columns:minmax(0,1fr)}.screen{height:640px}}
+
+/* ---------- A: Putih premium ---------- */
+.A{background:#fff;color:#111;font:15px/1.55 Inter,system-ui,sans-serif}
+.A h3,.A h4{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0;line-height:1.08}
+.A .s{padding:26px 20px}
+.A .hero{background:#fff;padding-top:34px}
+.A .pill{display:inline-block;background:#fff3b0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}
+.A h3{font-size:31px;font-weight:800;margin:12px 0 10px}
+.A h3 mark{background:linear-gradient(transparent 55%,#ffd60a 55%);color:inherit}
+.A .kit{border-radius:20px;margin:14px 0;background:#0f006e;padding:14px}
+.A .price{display:flex;align-items:baseline;gap:8px}
+.A .price b{font:800 34px/1 "Inter Tight",sans-serif}
+.A .btn{display:block;text-align:center;background:#111;color:#fff;font-weight:700;padding:15px;border-radius:14px;margin-top:12px;text-decoration:none}
+.A .btn.r{background:#e5172b}
+.A h4{font-size:22px;font-weight:800;margin-bottom:12px}
+.A .grey{background:#f4f4f5}
+.A .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.A .card{background:#fff;border:1px solid #e4e4e7;border-radius:16px;padding:10px;font-size:13px}
+.A .card img{border-radius:10px;margin-bottom:8px;aspect-ratio:1;object-fit:cover;width:100%}
+.A ol{margin:0;padding:0;list-style:none;counter-reset:a}
+.A ol li{counter-increment:a;display:grid;grid-template-columns:32px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid #e4e4e7}
+.A ol li::before{content:counter(a);font:700 13px/26px "Inter Tight";text-align:center;background:#111;color:#fff;border-radius:50%;width:26px;height:26px}
+.A ol li small{display:block;color:#71717a}
+.A .ck{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.A .ck li{display:flex;gap:10px;align-items:center;font-weight:600}
+.A .ck li::before{content:"";width:20px;height:20px;flex:none;border-radius:6px;background:#16a34a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3 3 7-7' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E")}
+.A blockquote{margin:0 0 10px;background:#fff;border:1px solid #e4e4e7;border-radius:16px;padding:14px;font-size:14px}
+.A blockquote span{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;margin-bottom:6px;background:#dcfce7;color:#166534}
+.A blockquote span.v1{background:#f4f4f5;color:#3f3f46}
+.A .dark{background:#111;color:#fff;text-align:center}
+.A .dark b{font:800 44px/1 "Inter Tight",sans-serif;display:block;margin:6px 0}
+
+/* ---------- B: Timeline editor ---------- */
+.B{background:#16161a;color:#e9e9ee;font:15px/1.5 Barlow,system-ui,sans-serif}
+.B h3,.B h4{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;margin:0;line-height:1}
+.B .bar{display:flex;justify-content:space-between;align-items:center;background:#0c0c0f;padding:12px 16px;font:500 12px "JetBrains Mono",monospace;color:#9b9ba8}
+.B .bar i{width:8px;height:8px;border-radius:50%;background:#ff3b4f;display:inline-block;margin-right:6px;font-style:normal}
+.B .s{padding:22px 16px}
+.B .view{background:#000;border-radius:12px;padding:10px;border:1px solid #2a2a33}
+.B .view img{border-radius:8px}
+.B .scrub{height:4px;background:#2a2a33;border-radius:4px;margin:10px 0 4px;position:relative}
+.B .scrub::after{content:"";position:absolute;left:0;top:0;height:100%;width:38%;background:#ffd60a;border-radius:4px}
+.B .tc{display:flex;justify-content:space-between;font:500 11px "JetBrains Mono",monospace;color:#8a8a96}
+.B h3{font-size:40px;font-weight:800;margin:16px 0 6px;color:#fff}
+.B h3 span{color:#ffd60a}
+.B .sub{color:#b4b4c0}
+.B .btn{display:flex;justify-content:space-between;align-items:center;background:#ffd60a;color:#111;font:800 20px "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 18px;border-radius:10px;margin-top:14px;text-decoration:none}
+.B h4{font-size:24px;font-weight:800;color:#ffd60a;margin-bottom:12px}
+.B .track{display:grid;gap:6px}
+.B .clip{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center;background:#22222a;border-left:4px solid var(--c,#4f7cff);border-radius:6px;padding:6px}
+.B .clip img{border-radius:4px;width:96px;height:54px;object-fit:cover;object-position:top}
+.B .clip small{display:block;font:500 11px "JetBrains Mono",monospace;color:#8a8a96}
+.B .lane{font:500 11px "JetBrains Mono",monospace;color:#8a8a96;margin:14px 0 6px}
+.B .fx{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.B .fx div{background:#22222a;border-radius:8px;padding:10px;font-weight:600;font-size:14px;border:1px solid #33333d}
+.B .fx div::before{content:"✓ ";color:#38d27a;font-weight:800}
+.B .bonus{display:flex;gap:8px;flex-wrap:wrap}
+.B .bonus span{background:#2b1630;border:1px solid #ff3b8a;color:#ffc2da;border-radius:6px;padding:6px 10px;font-weight:600;font-size:14px}
+.B .msg{background:#22222a;border-radius:12px;padding:12px;margin-bottom:8px;font-size:14px}
+.B .msg em{font:500 11px "JetBrains Mono",monospace;color:#38d27a;font-style:normal;display:block;margin-bottom:4px}
+.B .msg em.v1{color:#8a8a96}
+.B .export{background:#0c0c0f;text-align:center}
+.B .export b{font:800 54px/1 "Barlow Condensed",sans-serif;color:#fff;display:block}
+
+/* ---------- C: Buku latihan ---------- */
+.C{background:#fffdf4;color:#1d2a5b;font:15px/28px Nunito,system-ui,sans-serif;background-image:linear-gradient(#fffdf4 27px,#cfe0f5 28px);background-size:100% 28px;position:relative}
+.C::before{content:"";position:absolute;top:0;bottom:0;left:34px;width:2px;background:#f2a3a3}
+.C .s{padding:22px 18px 22px 48px;position:relative}
+.C h3,.C h4{font-family:Caveat,cursive;font-weight:700;margin:0;line-height:1}
+.C .cover{background:#1d3c8f;color:#fff;padding:26px 18px 22px 48px;background-image:none}
+.C .label{background:#fff;color:#1d2a5b;border-radius:6px;padding:10px 12px;font:700 14px/1.4 Nunito;border:2px solid #1d2a5b;transform:rotate(-1.5deg)}
+.C .label b{display:block;font:700 30px/1 Caveat,cursive;color:#e5172b}
+.C .cover img{margin-top:14px;border-radius:10px;transform:rotate(1.5deg);box-shadow:4px 4px 0 rgba(0,0,0,.35)}
+.C h3{font-size:44px;color:#e5172b;margin-bottom:4px}
+.C h4{font-size:34px;color:#1d3c8f;margin-bottom:4px}
+.C .hl{background:#fff36b;padding:0 4px}
+.C .tape{display:inline-block;background:rgba(255,214,10,.75);padding:2px 12px;font-weight:800;transform:rotate(-2deg)}
+.C ul{margin:0;padding-left:18px}
+.C .tick{list-style:none;padding:0}
+.C .tick li::before{content:"☑ ";color:#16a34a;font-weight:800}
+.C .polaroid{background:#fff;padding:8px 8px 4px;box-shadow:2px 3px 8px rgba(0,0,0,.18);transform:rotate(-2deg);margin:10px 6px;font:700 22px/1.2 Caveat,cursive;text-align:center}
+.C .polaroid.r{transform:rotate(2deg)}
+.C .note{background:#fff8b8;padding:10px 12px;line-height:1.45;box-shadow:2px 3px 6px rgba(0,0,0,.15);margin:10px 0;transform:rotate(-1deg)}
+.C .note i{font:700 20px Caveat,cursive;font-style:normal;color:#16a34a;display:block}
+.C .note i.v1{color:#6b7280}
+.C .stamp{display:inline-block;border:3px solid #e5172b;color:#e5172b;font:700 44px/1 Caveat,cursive;padding:6px 14px;border-radius:10px;transform:rotate(-4deg);margin:8px 0}
+.C .btn{display:block;text-align:center;background:#e5172b;color:#fff;font:800 17px Nunito;padding:13px;border-radius:10px;text-decoration:none;box-shadow:3px 3px 0 #1d2a5b;margin-top:8px;line-height:1.3}
+</style>
+</head>
+<body>
+<div class="band">
+  <header class="top">
+    <div>
+      <h1>Pilihan design salespage</h1>
+      <p>Tiga arah design untuk Kit Video AI (Beginner), dengan kandungan yang sama. Skrol dalam setiap telefon untuk tengok satu halaman penuh.</p>
+    </div>
+  </header>
+
+  <div class="board">
+    <section class="opt">
+      <h2><b>A</b>Putih premium</h2>
+      <p>Bersih, banyak ruang putih, highlight kuning dan butang hitam. Nampak profesional dan dipercayai.</p>
+      <ul class="fit"><li>Iklan FB/IG</li><li>Pembeli dewasa</li><li>Cepat loading</li></ul>
+      <div class="phone"><div class="screen A" id="A"></div></div>
+    </section>
+    <section class="opt">
+      <h2><b>B</b>Timeline editor</h2>
+      <p>Halaman berbentuk app edit video: hero jadi preview video, silibus jadi klip atas timeline.</p>
+      <ul class="fit"><li>Penonton TikTok</li><li>Content creator</li><li>Nampak "tech"</li></ul>
+      <div class="phone"><div class="screen B" id="B"></div></div>
+    </section>
+    <section class="opt">
+      <h2><b>C</b>Buku latihan</h2>
+      <p>Kertas bergaris, nota tulisan tangan, pita dan polaroid. Mesra beginner, cikgu dan pelajar.</p>
+      <ul class="fit"><li>Beginner</li><li>Cikgu &amp; pelajar</li><li>Mesra &amp; santai</li></ul>
+      <div class="phone"><div class="screen C" id="C"></div></div>
+    </section>
+  </div>
+  <p class="hint">Semua butang beli menghala ke borang BCL yang sama.</p>
+  <p class="now">Design sekarang (poster biru-kuning macam Canva lama) kekal sebagai pilihan asal. Beritahu huruf pilihan anda, atau campurkan: contohnya hero A dengan silibus B.</p>
+</div>
+
+<script>
+{
+const BUY='https://mamatkilat.bcl.my/form/kit-video-ai-beginner-mamatkilat';
+const parts=[
+ ['p1','Part 1','Pengenalan Flow & ChatGPT','basic'],
+ ['p2','Part 2','Teknik 1: Text to Video','basic'],
+ ['p3','Part 3','Teknik 2: Frame to Video','basic'],
+ ['p4','Part 4','Teknik 3: Ingredients','basic'],
+ ['p5','Part 5','Guna muka sendiri','adv'],
+ ['p6','Part 6','Guna produk','adv'],
+ ['p7','Part 7','Muka + produk','adv'],
+ ['p8','Part 8','Kekalkan watak, tempat sama','adv'],
+ ['p9','Part 9','Kekalkan watak, tempat berbeza','adv']];
+const benefit=['Akses seumur hidup','Bayar sekali sahaja','Dapat update percuma','Berpeluang menjana side income'];
+const bonus=['Group Support','Group Arahan Prompt','Master Prompt Affiliate','Omni Prompt generator'];
+const quotes=[
+ ['V2','Okay.. mudah ikut sbb ajar step by step.. boleh ulang2 belajar sampai jadi.. & satu lg .. soalan dijawab tk kira masa. Klau org yg dh berumur mcm sy boleh ikut… apalagi anak2 muda'],
+ ['V2','Alhamdulillah..dh JD.. Terima kasih tuan. Ikut satu2 step yg tuan bg'],
+ ['V1','amat berbantu dari saya tak tau pape, sampaikan saya da bole buat 7 content dalam masa sehari untuk assignment'],
+ ['V1','Korang beli lah, saya dah beli dengan abang nie. Senang nak faham']];
+const steps=['Check email','Akan terima email dari BCL','Klik link dalam email tersebut','Selamat belajar!'];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const img=(n,a)=>`<img src="img/${n}.webp" alt="${esc(a)}" loading="eager">`;
+
+document.getElementById('A').innerHTML=`
+<div class="s hero"><span class="pill">Buat video AI sendiri dari zero</span>
+<h3>Pakej panduan belajar: <mark>Kit Video AI</mark> (Beginner)</h3>
+<p>E-Book V2 + video panduan step-by-step guna Flow dan ChatGPT.</p>
+<div class="kit">${img('kit','Kotak Kit Video AI Beginner V2')}</div>
+<div class="price"><b>RM 29.90</b><span>bayar sekali sahaja</span></div>
+<a class="btn r" href="${BUY}">Tekan sini untuk beli</a></div>
+<div class="s grey"><h4>Apa yang anda dapat</h4><div class="two">
+<div class="card">${img('ebook','E-Book V2')}<b>E-Book V2</b><br>Buat Video AI Sendiri Dari Zero</div>
+<div class="card">${img('playlist','Video panduan')}<b>Video Panduan</b><br>9 part, latest tutorial</div></div></div>
+<div class="s"><h4>Silibus</h4><ol>${parts.map(p=>`<li><span>${esc(p[2])}<small>${p[3]=='basic'?'Basic':'Advance'}</small></span></li>`).join('')}<li><span>Gabung scene dalam CapCut<small>Sedikit editing</small></span></li></ol></div>
+<div class="s grey"><h4>Benefit</h4><ul class="ck">${benefit.map(b=>`<li>${b}</li>`).join('')}</ul>
+<h4 style="margin-top:22px">Bonus percuma</h4><ul class="ck">${bonus.map(b=>`<li>${b}</li>`).join('')}</ul></div>
+<div class="s"><h4>Kata mereka yang dah beli</h4>${quotes.map(q=>`<blockquote><span class="${q[0]=='V1'?'v1':''}">Feedback ${q[0]}</span><br>“${esc(q[1])}”</blockquote>`).join('')}</div>
+<div class="s dark">Berminat nak belajar?<b>RM 29.90</b><a class="btn r" href="${BUY}">Tekan sini untuk beli</a>
+<p style="font-size:13px;color:#a1a1aa;margin-top:14px">Selepas bayar: check email dari BCL, klik link, selamat belajar!</p></div>`;
+
+const col=['#4f7cff','#4f7cff','#4f7cff','#4f7cff','#ff3b8a','#ff3b8a','#ff3b8a','#ff3b8a','#ff3b8a'];
+document.getElementById('B').innerHTML=`
+<div class="bar"><span><i></i>REC · kit_video_ai_v2.mp4</span><span>1080×1920</span></div>
+<div class="s"><div class="view">${img('kit','Kotak Kit Video AI Beginner V2')}<div class="scrub"></div><div class="tc"><span>00:00:12</span><span>buat dari zero</span></div></div>
+<h3>Kit Video AI <span>(Beginner)</span></h3><p class="sub">Pakej panduan belajar buat video AI sendiri dari zero. E-Book V2 + video panduan.</p>
+<a class="btn" href="${BUY}"><span>Beli · RM 29.90</span><span>▶</span></a></div>
+<div class="s"><h4>Timeline silibus</h4>
+<div class="lane">TRACK 1 · BASIC</div><div class="track">${parts.slice(0,4).map((p,i)=>`<div class="clip" style="--c:${col[i]}">${img(p[0],p[1]+': '+p[2])}<span><small>${p[1]}</small>${esc(p[2])}</span></div>`).join('')}</div>
+<div class="lane">TRACK 2 · ADVANCE</div><div class="track">${parts.slice(4).map((p,i)=>`<div class="clip" style="--c:${col[i+4]}">${img(p[0],p[1]+': '+p[2])}<span><small>${p[1]}</small>${esc(p[2])}</span></div>`).join('')}</div>
+<div class="lane">TRACK 3 · EDITING</div><div class="track"><div class="clip" style="--c:#38d27a">${img('capcut','Gabung scene dalam CapCut')}<span><small>CapCut</small>Gabung scene demi scene</span></div></div></div>
+<div class="s"><h4>Benefit</h4><div class="fx">${benefit.map(b=>`<div>${b}</div>`).join('')}</div>
+<h4 style="margin-top:20px">Bonus percuma</h4><div class="bonus">${bonus.map(b=>`<span>+ ${b}</span>`).join('')}</div></div>
+<div class="s"><h4>Komen penonton</h4>${quotes.map(q=>`<div class="msg"><em class="${q[0]=='V1'?'v1':''}">● Feedback ${q[0]}</em>${esc(q[1])}</div>`).join('')}</div>
+<div class="s export"><p class="sub">Siap untuk export?</p><b>RM 29.90</b><a class="btn" href="${BUY}"><span>Tekan sini untuk beli</span><span>⤓</span></a>
+<p class="sub" style="font-size:13px;margin-top:12px">${steps.join(' → ')}</p></div>`;
+
+document.getElementById('C').innerHTML=`
+<div class="cover"><div class="label"><b>Kit Video AI</b>Buku: Pakej Panduan Belajar (Beginner)<br>Nama: ____________ Kelas: Zero → Boleh!</div>${img('kit','Kotak Kit Video AI Beginner V2')}</div>
+<div class="s"><h3>Buat video AI sendiri dari zero!</h3>
+<p>Dalam kit ni ada <span class="hl">E-Book V2</span> dan <span class="hl">video panduan</span> guna Flow &amp; ChatGPT.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr"><div class="polaroid">${img('ebook','E-Book V2')}E-Book V2</div><div class="polaroid r">${img('p1','Video panduan Part 1')}Video panduan</div></div></div>
+<div class="s"><h4>Isi kandungan</h4><span class="tape">Basic</span><ul>${parts.slice(0,4).map(p=>`<li>${p[1]}: ${esc(p[2])}</li>`).join('')}</ul>
+<span class="tape" style="margin-top:6px">Advance</span><ul>${parts.slice(4).map(p=>`<li>${p[1]}: ${esc(p[2])}</li>`).join('')}</ul>
+<span class="tape" style="margin-top:6px">Sedikit editing</span><ul><li>Gabung scene dalam CapCut</li></ul></div>
+<div class="s"><h4>Kenapa best?</h4><ul class="tick">${benefit.map(b=>`<li>${b}</li>`).join('')}</ul>
+<h4 style="margin-top:10px">Hadiah percuma ✎</h4><ul>${bonus.map(b=>`<li>${b}</li>`).join('')}</ul></div>
+<div class="s"><h4>Nota dari pembeli</h4>${quotes.map(q=>`<div class="note"><i class="${q[0]=='V1'?'v1':''}">Feedback ${q[0]}</i>“${esc(q[1])}”</div>`).join('')}</div>
+<div class="s"><h4>Berminat nak belajar?</h4><div class="stamp">RM 29.90</div><a class="btn" href="${BUY}">Tekan sini untuk beli</a>
+<p style="margin-top:12px">Lepas bayar: ${steps.map((s,i)=>`${i+1}) ${s}`).join(' ')}</p></div>`;
+}
+</script>
+</body>
+</html>
