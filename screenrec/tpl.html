@@ -46,7 +46,7 @@
   #credit .big { display: flex; align-items: baseline; gap: 26px; }
   #c100 { font-size: 120px; font-weight: 900; color: rgba(255,255,255,.4); position: relative; }
   #c100 i { position: absolute; left: -8px; right: -8px; top: 52%; height: 10px; background: #e5484d; border-radius: 6px; transform-origin: 0 50%; transform: scaleX(0); }
-  #c50 { font-size: 160px; font-weight: 900; color: #D97757; }
+  #c50 { opacity: 0; font-size: 160px; font-weight: 900; color: #D97757; }
   #credit p { font-size: 28px; color: rgba(255,255,255,.75); margin-top: 6px; }
   .side { top: 190px; width: 470px; }
   .side h3 { font-size: 40px; font-weight: 800; margin-bottom: 18px; }
@@ -85,7 +85,7 @@
     </div>
     <div id="credit" class="card clip" data-start="%creditS%" data-duration="%creditD%">
       <div class="lbl">KREDIT HARIAN · AKAUN PERCUMA</div>
-      <div class="big"><div id="c100">100<i></i></div><div id="c50">100</div></div>
+      <div class="big"><div id="c100">100<i></i></div><div id="c50">50</div></div>
       <p>Kredit refresh setiap hari</p>
     </div>
     <div id="resL" class="card side clip" data-start="%resS%" data-duration="%resD%">
@@ -170,9 +170,8 @@ tl.to("#hook",{opacity:0,duration:.35},%hookS%+%hookD%-.35);
 // credit card
 const cS=%creditS%, cD=%creditD%;
 tl.from("#credit",{x:-60,opacity:0,duration:.5,ease:"power3.out"},cS);
-const ctr={v:100};
-tl.to("#c100 i",{scaleX:1,duration:.35,ease:"power2.out"},cS+1.6);
-tl.to(ctr,{v:50,duration:1.1,ease:"power2.out",onUpdate:()=>{document.getElementById("c50").textContent=Math.round(ctr.v);}},cS+1.9);
+tl.to("#c100 i",{scaleX:1,duration:.35,ease:"power2.out"},cS+.8);
+tl.fromTo("#c50",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.45,ease:"back.out(2)",immediateRender:false},cS+2.7);
 tl.to("#credit",{x:-60,opacity:0,duration:.35},cS+cD-.35);
 // side cards
 [["#resL","#resR",%resS%,%resD%],["#ovL","#ovR",%ovvS%,%ovvD%]].forEach(([L,R,s,d])=>{

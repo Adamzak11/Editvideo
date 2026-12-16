@@ -16,7 +16,7 @@
 | Masa | Bab | Apa jadi |
 |---|---|---|
 | 0:00 | 01 Apa yang baru | Hook: "Google Flow dah update." + pil Kredit 100 → 50 · Layout baru · Model AI berubah |
-| 0:16 | | Zoom 2.5× ke "50 Google Flow credits". Kad kaunter: 100 dipangkah, nombor turun ke 50 |
+| 0:16 | | Zoom 2.5× ke "50 Google Flow credits". Kad kredit: "100" dipangkah masa sebut 100, "50" muncul masa sebut 50 |
 | 0:32 | 02 Project baru | Zoom + highlight "New project" |
 | 0:41 | 03 Flow Agent | Zoom bar bawah. Highlight butang Flow Agent → "Macam ChatGPT, tapi dalam Flow" |
 | 1:10 | | Zoom ke side panel agent ("Use side panel") |
