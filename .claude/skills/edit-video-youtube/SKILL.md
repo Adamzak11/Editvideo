@@ -28,6 +28,9 @@ Contoh siap: `googleflow_update_final.mp4` (5:57). Source: `screenrec/` dan `ref
 
 Versi B "Editorial Kuning": skrin penuh 1920×990 + jalur krim bawah, bulatan marker kuning `#FFD60A` dilukis (SVG stroke) + nota kuning condong, kad bab krim wipe setiap tukar topik, kad gaya kertas, zoom `expo.inOut`.
 
+## Alat
+Environment `editvideo` ada setup script yang pasang `faster-whisper`, `hyperframes` + `gsap` (npm global) dan model Whisper medium. Semak: `hyperframes --version`. Kalau tiada: `pip install faster-whisper && npm install -g hyperframes gsap`. GSAP untuk project: `cp "$(npm root -g)/gsap/dist/gsap.min.js" hf/`.
+
 ## Aliran kerja
 Semua kerja di scratchpad; simpan source akhir ke `<nama>/` dalam repo dan commit.
 
