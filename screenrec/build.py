@@ -1,24 +1,28 @@
 import json, re, html
-S=json.load(open('seg.json')); tr=json.load(open('tr.json'))
+S=json.load(open('seg2.json')); tr=json.load(open('tr2.json'))
 DUR=round(S[-1][2]+S[-1][1]-S[-1][0],2)
 def T(t):
     for a,b,o in S:
         if t<a: return round(o,3)
         if t<=b: return round(o+t-a,3)
     return DUR
-# ---- words with fixes
-W=[[a,b,w.strip()] for s in tr for a,b,w in s['words']]
+def kept(a,b):
+    m=(a+b)/2
+    return any(x<=m<=y for x,y,_ in S)
+FILL=re.compile(r'^(a+h*|e+h*|e+m+|m+|h+m+|er+m*|uh+m*|u+m+|aa+|ee+|em|erm|hmm+|emm+)$',re.I)
+W=[[wd[0],wd[1],wd[2].strip()] for s in tr for wd in s['words']]
+W=[w for w in W if not FILL.match(w[2].lower().strip('.,?!…')) and kept(w[0],w[1])]
+PAIR={('cik','lgbt'):'ChatGPT',('cek','gpt'):'ChatGPT',('check','gpt'):'ChatGPT',('perlu','cuma'):'percuma',('om','ni'):'Omni',('tolong','puan'):'tuan-puan'}
+rep={'vio':'Veo','view':'Veo','gmat':'jimat','jemput':'jimat','akun':'akaun','satus':'100','darangkan':'terangkan','q':'Dah','mode':'model','daya':'dia','right':'buat','prom':'prompt','kredits':'kredit','credit':'kredit','bagian':'bahagian','second':'saat','charge':'caj','cas':'caj','flow':'Flow','google':'Google','nano':'Nano','banana':'Banana','omni':'Omni','agent':'agent','okey':'okey'}
 out=[]; i=0
 while i<len(W):
-    a,b,w=W[i]; lw=w.lower().strip('.,?!')
-    nx=W[i+1][2].lower().strip('.,?!') if i+1<len(W) else ''
-    p=w[len(w.rstrip('.,?!')):]
-    if lw in('toh','check') and nx in('mpuan','gpt'):
-        out.append([a,W[i+1][1],('tuan-tuan' if lw=='toh' else 'ChatGPT')+W[i+1][2][len(W[i+1][2].rstrip('.,?!')):]]); i+=2; continue
-    if lw=='perlu' and nx=='cuma': out.append([a,W[i+1][1],'percuma'+W[i+1][2][len(W[i+1][2].rstrip('.,?!')):]]); i+=2; continue
-    if lw=='generate' and nx=='credit': w='jimat'+p
-    rep={'view':'Veo','ckgbt':'ChatGPT','bagian':'bahagian','credit':'kredit','prom':'prompt','flow':'Flow','google':'Google','omni':'Omni','nano':'Nano','banana':'Banana','technik':'Teknik','cuman':'cuma','diary':'dia','aja':'buat','q':'Dah','cas':'caj','seconds':'saat','second':'saat','eh':'eh'}
+    a,b,w=W[i]; lw=w.lower().strip('.,?!…')
+    nx=W[i+1][2].lower().strip('.,?!…') if i+1<len(W) else ''
+    p=w[len(w.rstrip('.,?!…')):]
+    if (lw,nx) in PAIR:
+        w2=W[i+1][2]; out.append([a,W[i+1][1],PAIR[(lw,nx)]+w2[len(w2.rstrip('.,?!…')):]]); i+=2; continue
     if lw in rep: w=rep[lw]+p
+    if i==0 or (out and out[-1][2][-1:] in '.?!'): w=w[:1].upper()+w[1:]
     out.append([a,b,w]); i+=1
 W=out
 KEY=re.compile(r'^(kredit|50|100|omni|veo|nano|banana|360|720|agent|upscale|percuma|subscribe|8|10|30|15|5|chatgpt|layout|model|resolution|720p|360p)$',re.I)

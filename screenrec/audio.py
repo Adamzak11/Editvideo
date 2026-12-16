@@ -7,7 +7,7 @@ import sys, wave
 import numpy as np
 
 SR = 48000
-DUR = 348.48
+DUR = 357.48
 VOICE, OUT = sys.argv[1], sys.argv[2]
 rng = np.random.default_rng(11)
 SEG0 = [(2.95, 10.20, 0.0), (12.10, 14.40, 7.25), (15.45, 23.35, 9.55), (23.80, 25.80, 17.45), (26.15, 31.80, 19.45)]
@@ -238,7 +238,7 @@ for a, b, box, H in Z:
 cS = CARDS['credit'][0]
 add(sfx, pop(700), cS, 0.5, -0.5)
 add(sfx, scribble(0.25), cS + 0.8, 0.6, -0.4)
-add(sfx, pop(1200), cS + 2.7, 0.7, -0.4); add(sfx, ding(), cS + 2.75, 0.35)
+add(sfx, pop(1200), cS + 2.88, 0.7, -0.4); add(sfx, ding(), cS + 2.93, 0.35)
 for k_ in ('res', 'ovv'):
     s0 = CARDS[k_][0]
     add(sfx, whoosh(0.4, True), s0 - 0.1, 0.35)
