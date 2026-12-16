@@ -1,2 +1,4 @@
 *.wav
 *.mov
+.*.hf-transaction-*/
+work-*-*-*-*-*/
