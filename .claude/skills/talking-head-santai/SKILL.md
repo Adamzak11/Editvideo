@@ -1,9 +1,9 @@
 ---
-name: bilik-edit
-description: Edit video talking-head (TikTok/Reels 9:16) dalam style "Bilik Edit" guna HyperFrames, dengan caption kata-demi-kata, marker lukisan tangan, reveal UI editor, kad chat AI, end card CTA, serta BGM lo-fi dan SFX yang dijana sendiri. Guna bila user minta "edit style Bilik Edit", "style macam video IMG_4746", atau edit video pendek dengan effect + sound tanpa nampak AI slop.
+name: talking-head-santai
+description: Edit video talking-head (TikTok/Reels 9:16) dalam style "Talking Head Santai" (dulu dipanggil "Bilik Edit") guna HyperFrames, dengan caption kata-demi-kata, marker lukisan tangan, reveal UI editor, kad chat AI, end card CTA, serta BGM lo-fi dan SFX yang dijana sendiri. Guna bila user minta "talking head santai", "edit style Bilik Edit", "style macam video IMG_4746", atau edit video pendek dengan effect + sound tanpa nampak AI slop.
 ---
 
-# Style "Bilik Edit"
+# Style "Talking Head Santai"
 
 Video talking-head yang "di-edit depan mata". Gimik utamanya meta: di satu saat, frame mengecil masuk ke UI timeline editor, kemudian zoom balik dan video nampak siap ter-edit. Gimik besar cuma satu; effect lain kecil dan ikut perkataan.
 
@@ -53,7 +53,7 @@ Jangan letak overlay atas muka. Talking-head selfie biasanya isi frame dari y≈
 7. **Render:** `npx hyperframes render -q delivery -f 30 -o <out>.mp4` (~2 min untuk 15 s). Semak `ebur128`: sasaran sekitar -14 LUFS, puncak ≤ -1 dB. Buat contact sheet untuk semak.
 8. **Simpan:** commit MP4 dan source (`index.html`, `audio.py`, transkrip) ke branch kerja. Fail `.wav`/`.mov` sudah di-gitignore.
 
-## Variasi "Bilik Edit+" (video green screen), contoh `img4760/`
+## Variasi "Talking Head Santai+" (video green screen), contoh `img4760/`
 
 - **Buang latar:** potong segmen dulu (ffmpeg concat ke `cut.mp4`), kemudian `npx hyperframes remove-background cut.mp4 -o cut_alpha.mov`. Kelajuan lebih kurang 1.7 fps di CPU, dan fail ProRes sangat besar (~1.4 GB untuk 25 s). Lepas tu tukar ke webm: `ffmpeg -i cut_alpha.mov -vf "despill=type=green:mix=0.6:expand=0.1,format=yuva420p" -c:v libvpx-vp9 -pix_fmt yuva420p -crf 22 -b:v 0 person.webm`. Model AI ni buang dinding dan kerusi juga, bukan hijau saja.
 - **Latar baru:** jana guna ElevenLabs `creative_generate_image` (`bytedance-seedream-5-pro`). Ini guna kredit user, dan output keluar 16:9 2048×1152. Crop 768×1152, scale ke 1280×1920, kemudian `gblur=sigma=3` untuk depth. Host `elevenlabsusercontent.com` mesti dibenarkan dalam environment.

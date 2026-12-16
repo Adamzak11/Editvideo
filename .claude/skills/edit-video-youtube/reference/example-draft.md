@@ -2,7 +2,7 @@
 
 **Format:** 16:9, 1920×1080, 30 fps (sesuai untuk YouTube / tutorial)
 **Panjang:** 6:46 asal → **5:48** selepas potong (58 saat senyap & jeda dibuang, 87 potongan)
-**Style:** Bilik Edit (Inter Display, aksen oren `#D97757`, grain halus, tiada emoji)
+**Style:** Dark Studio (dari keluarga Talking Head Santai) (Inter Display, aksen oren `#D97757`, grain halus, tiada emoji)
 
 ## Rupa asas
 - Rakaman skrin dalam "tetingkap" bucu bulat atas latar gelap. Bar alamat browser dipotong.
