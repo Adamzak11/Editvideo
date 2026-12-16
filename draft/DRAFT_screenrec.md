@@ -34,3 +34,8 @@
 - Suara dibersihkan & dinaikkan (dah siap: highpass, buang noise, compressor, -15 LUFS).
 - BGM lo-fi perlahan, sentiasa di bawah suara (tutorial panjang, jadi lebih senyap dari video TikTok).
 - SFX halus: whoosh bila zoom masuk/keluar, pop bila highlight muncul, tick bila kaunter kredit turun.
+
+## Dua versi untuk dipilih
+- **Versi A · Dark Studio** (`screenrec_storyboard_A.jpg`): latar gelap, skrin dalam tetingkap bucu bulat, bar bab di atas, kotak oren + spotlight, zoom halus, tag `ZOOM 2.0×`.
+- **Versi B · Editorial Kuning** (`screenrec_storyboard_B.jpg`): skrin penuh, jalur krim di bawah untuk caption, bulatan marker kuning dilukis + nota kuning condong, kad bab krim "wipe" setiap tukar topik, kad info gaya kertas, kata kunci caption distabilo kuning, zoom lebih laju.
+Kedua-dua versi guna potongan, transkrip dan masa zoom yang sama.

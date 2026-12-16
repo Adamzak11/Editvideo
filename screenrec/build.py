@@ -37,7 +37,7 @@ for k,ph in enumerate(P):
     cap.append(f'<div id="cap{k}" class="cap clip" data-start="{st}" data-duration="{d}">{spans}</div>')
     for j,(a,b,w) in enumerate(ph): js.append(f'["w{k}_{j}",{a}]')
 # chapters (source time)
-CH=[(3.4,'Apa yang baru'),(30,'Project baru'),(43.9,'Flow Agent'),(102,'Model AI'),(147,'Resolusi & kredit'),(219,'Imej · Nano Banana 3'),(253,'Video · Veo 3.1 Lite'),(300,'Omni vs Veo'),(332,'Penutup')]
+CH=[(3.4,'Apa yang baru'),(30,'Project baru'),(43.9,'Flow Agent'),(102,'Model AI'),(147,'Resolusi & kredit'),(219,'Imej · Nano Banana 3'),(253,'Video · Veo 3.1 Lite'),(279.9,'Omni vs Veo'),(332,'Penutup')]
 CHo=[[T(t),n] for t,n in CH]
 # zooms: src start, src end, focus box, highlights [(src t, box, label)]
 Z=[(19.6,26.5,(890,160,1260,300),[(20.2,(905,172,1250,232),'50 kredit sehari')]),
@@ -50,10 +50,12 @@ Z=[(19.6,26.5,(890,160,1260,300),[(20.2,(905,172,1250,232),'50 kredit sehari')])
    (263.3,278.5,(540,250,960,600),[(263.6,(555,440,948,489),'8 saat · 720p'),(269.0,(600,552,900,584),'10 kredit sahaja')]),
    (372.0,392.0,(280,520,1020,700),[(372.6,(289,569,1011,687),'Flow Agent — tak perlu ChatGPT lagi')])]
 Zo=[[T(a),T(b),list(box),[[T(t),list(bx),l] for t,bx,l in hl]] for a,b,box,hl in Z]
-CARDS={'hook':[0,3.6],'credit':[T(20.4),T(26.3)],'res':[T(183.3),T(218.6)],'ovv':[T(279.9),T(317.8)],'end':[T(400.3),DUR]}
-tpl=open('tpl.html').read()
+CARDS={'hook':[0,3.6],'credit':[T(20.4),T(26.3)],'res':[T(183.3),T(218.6)],'ovv':[T(279.9)+1.5,T(317.8)],'end':[T(400.3),DUR]}
+import sys
+TPL=sys.argv[1] if len(sys.argv)>1 else 'tpl.html'; OUT=sys.argv[2] if len(sys.argv)>2 else 'hf/index.html'
+tpl=open(TPL).read()
 tpl=tpl.replace('%DUR%',str(DUR)).replace('%CAPS%','\n'.join(cap)).replace('%WORDS%','['+','.join(js)+']')
 tpl=tpl.replace('%CH%',json.dumps(CHo)).replace('%Z%',json.dumps(Zo)).replace('%CARDS%',json.dumps(CARDS))
 for k,(a,b) in CARDS.items(): tpl=tpl.replace(f'%{k}S%',str(round(a,3))).replace(f'%{k}D%',str(round(b-a,3)))
-open('hf/index.html','w').write(tpl)
+open(OUT,'w').write(tpl)
 print('DUR',DUR,'phrases',len(P),'words',len(W)); print(CARDS); print([z[:2] for z in Zo])
