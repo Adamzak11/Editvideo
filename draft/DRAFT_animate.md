@@ -54,7 +54,7 @@ Masa = masa dalam video asal. Yang disimpan ialah ayat yang lengkap / yang terak
 1. Upload gambar ke ChatGPT
 2. Prompt: animate + durasi + bercakap
 3. Masukkan dialog dalam "…"
-4. Flow: tekan lama gambar → Animate
+4. Flow: butang Animate di penjuru kad gambar
 5. Tetapan: saiz ikut gambar, Omni 1.2 Flash, 360p, 6 saat
 6. Butang + → Extend (akaun berbayar)
 7. Prompt 2 karakter: kiri Atok, kanan Cucu, dialog BM
